@@ -1,3 +1,9 @@
+A test admin user is generated whenever you seed the database. Here are their credentials
+```json
+  email: test@monkey.com
+  password: Aa123456
+```
+
 To generate a user and log in with it, do the following:
 ## POST /signup/
 Body:
