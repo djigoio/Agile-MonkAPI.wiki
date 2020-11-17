@@ -46,3 +46,4 @@ Should return:
     }
 }
 ```
+Now you can access the users and customers endpoints. For futher information about these two, please visit their pages.
