@@ -15,10 +15,10 @@ Customer  attributes:
 - Returns a specific customer in the system
 ## POST /v1/customers
  - Creates a new customer
-Allowed params: `:name`, `:surname`, `:avatar`
+ - Allowed params: `:name`, `:surname`, `:avatar`
 ## PUT /v1/customers/:id
 - Updates a customer
-Allowed params: `:name`, `:surname`, `:avatar`
+- Allowed params: `:name`, `:surname`, `:avatar`
 ## DELETE /v1/customers/:id
 - Deletes an specific customer
 
