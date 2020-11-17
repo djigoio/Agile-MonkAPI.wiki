@@ -11,7 +11,8 @@ Body:
     "email": "a@b.com",
     "password": "Aa123456"
   }
-}```
+}
+```
 Should return:
 
 ```json
@@ -25,7 +26,8 @@ Should return:
         "updated_at": "2020-11-17T15:16:23.775Z",
         "is_admin": false
     }
-}```
+}
+```
 
 ## POST /login/
 Body:
@@ -35,7 +37,8 @@ Body:
     "email": "a@b.com",
     "password": "Aa123456"
   }
-}```
+}
+```
 
 Should return:
 ```json
@@ -45,4 +48,5 @@ Should return:
     "data": {
         "token": "Long random token 🔢 "
     }
-}```
+}
+```
