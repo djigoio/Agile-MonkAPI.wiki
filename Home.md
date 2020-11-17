@@ -23,7 +23,7 @@ Should return:
         "updated_at": "2020-11-17T15:16:23.775Z",
         "is_admin": false
     }
-}
+}`
 
 ## POST /login/
 Body:
