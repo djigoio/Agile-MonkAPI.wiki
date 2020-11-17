@@ -14,10 +14,10 @@ User attributes:
 - Returns a specific user in the system
 ## POST /v1/users
  - Creates a new user
-Allowed params: `:email`, `:password`, `:is_admin`
+ - Allowed params: `:email`, `:password`, `:is_admin`
 ## PUT /v1/users/:id
 - Updates a user
-Allowed params: `:email`, `:password`, `:is_admin`
+- Allowed params: `:email`, `:password`, `:is_admin`
 ## DELETE /v1/users/:id
 - Deletes an specific user
 
