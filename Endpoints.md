@@ -1,0 +1,1 @@
+These pages will show you the usable endpoints.
