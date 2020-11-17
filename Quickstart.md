@@ -1,7 +1,3 @@
-Welcome to the MonkAPI wiki.
-
-For endpoint instructions, please follows the links in the right sidebar 😇
-
 To generate a user and log in with it, do the following:
 ## POST /signup/
 Body:
