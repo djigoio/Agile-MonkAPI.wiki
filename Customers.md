@@ -22,7 +22,7 @@ Allowed params: `:name`, `:surname`, `:avatar`
 ## DELETE /v1/customers/:id
 - Deletes an specific customer
 
-#Example of a request
+# Example of a request
 ## PUT /v1/customers/10
 Headers:
  - Authorization: Bearer example_token
