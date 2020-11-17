@@ -8,7 +8,7 @@ Body:
 ```json
 {
   "user": {
-    "email": "a@b.com",
+    "email": "a@bc.com",
     "password": "Aa123456"
   }
 }
@@ -34,7 +34,7 @@ Body:
 ```json
 {
   "user": {
-    "email": "a@b.com",
+    "email": "a@bc.com",
     "password": "Aa123456"
   }
 }
